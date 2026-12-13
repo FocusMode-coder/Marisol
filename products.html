@@ -85,10 +85,12 @@
         }
 
         .products-grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center; /* leftover cards in the last row sit centered */
             gap: 2.5rem;
         }
+        .products-grid > .product-card { flex: 0 0 calc((100% - 5rem) / 3); }
 
         /* ===== PRODUCT CARD ===== */
         .product-card {
@@ -372,13 +374,15 @@
 
         /* ===== RESPONSIVE ===== */
         @media (max-width: 1024px) {
-            .products-grid { grid-template-columns: repeat(2, 1fr); gap: 2rem; }
+            .products-grid { gap: 2rem; }
+            .products-grid > .product-card { flex-basis: calc((100% - 2rem) / 2); }
         }
 
         @media (max-width: 640px) {
             .shop-hero { padding: 5.5rem 1.5rem 3rem; }
             .shop-section { padding: 0 1.25rem 4rem; }
-            .products-grid { grid-template-columns: 1fr; gap: 1.75rem; }
+            .products-grid { gap: 1.75rem; }
+            .products-grid > .product-card { flex-basis: 100%; }
             .product-card-body { padding: 1.5rem 1.5rem 1.25rem; }
         }
     </style>
