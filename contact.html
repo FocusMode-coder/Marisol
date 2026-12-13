@@ -229,7 +229,7 @@
 
             <div class="section">
                 <div class="card">
-                    <form action="#" method="POST" class="form-grid">
+                    <form id="contactForm" action="https://formspree.io/f/xkjbrnvb" method="POST" class="form-grid">
                         <div class="form-group">
                             <label for="name" class="form-label">Your Name</label>
                             <input type="text" id="name" name="name" class="form-input" required>
@@ -251,8 +251,14 @@
                         </div>
 
                         <button type="submit" class="btn btn-full">Send Message</button>
-                        <p class="form-helper">We reply within 24–48 hours.</p>
+                        <p class="form-helper">We reply within 24 to 48 hours.</p>
+                        <p id="contactError" class="form-helper" style="display:none; color:#a2511d;">Sorry, your message didn't send. Please try again, or message us on Instagram @thegoddesssparktribe.</p>
                     </form>
+
+                    <div id="contactSuccess" style="display:none; flex-direction:column; align-items:center; text-align:center; gap:.5rem; padding:2rem 1rem;">
+                        <strong style="font-size:1.25rem;">Thank you! Your message was sent.</strong>
+                        <p>We'll get back to you within 24 to 48 hours.</p>
+                    </div>
                 </div>
             </div>
         </div>
@@ -286,17 +292,33 @@
             });
         });
 
-        document.getElementById('contactForm')?.addEventListener('submit', function(e) {
+        // Contact form: sends to Formspree, which emails the message to Sunshine.
+        document.getElementById('contactForm')?.addEventListener('submit', async function(e) {
             e.preventDefault();
-            
-            document.getElementById('contactForm').style.display = 'none';
-            document.getElementById('contactSuccess').style.display = 'flex';
-            
-            document.getElementById('contactSuccess').scrollIntoView({ behavior: 'smooth', block: 'center' });
-            
-            setTimeout(() => {
-                this.reset();
-            }, 1000);
+            const form = this;
+            const btn = form.querySelector('button[type="submit"]');
+            const err = document.getElementById('contactError');
+            err.style.display = 'none';
+            btn.disabled = true;
+            btn.textContent = 'Sending...';
+            try {
+                const res = await fetch(form.action, {
+                    method: 'POST',
+                    body: new FormData(form),
+                    headers: { 'Accept': 'application/json' }
+                });
+                if (!res.ok) throw new Error('Formspree error ' + res.status);
+                form.reset();
+                form.style.display = 'none';
+                const ok = document.getElementById('contactSuccess');
+                ok.style.display = 'flex';
+                ok.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            } catch (x) {
+                err.style.display = 'block';
+            } finally {
+                btn.disabled = false;
+                btn.textContent = 'Send Message';
+            }
         });
     </script>
 </body>
