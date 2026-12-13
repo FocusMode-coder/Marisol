@@ -870,64 +870,31 @@
         <!-- Join the Tribe Form Section -->
         <section class="gst-section" id="join">
             <h2>Join the Tribe</h2>
-            <p>Share your journey and get personalized insights to support your transformation.</p>
+            <p>Join the list to be the first to hear about new workbooks, launches and special offers.</p>
             
-            <form id="tribe-form" onsubmit="handleFormSubmit(event)">
-                <div class="gst-form-group">
-                    <label for="name">Your Name</label>
-                    <input type="text" id="name" name="name" required>
-                </div>
-
-                <div class="gst-form-group">
-                    <label for="email">Email Address</label>
-                    <input type="email" id="email" name="email" required>
-                </div>
-
-                <div class="gst-form-group">
-                    <label for="journey">Where are you on your journey?</label>
-                    <select id="journey" name="journey" required>
-                        <option value="">Select one...</option>
-                        <option value="just-starting">Just starting my awakening</option>
-                        <option value="actively-transforming">Actively transforming</option>
-                        <option value="embodying-power">Embodying my power</option>
-                        <option value="leading-others">Leading others</option>
-                    </select>
-                </div>
-
-                <div class="gst-form-group">
-                    <label>What resonates most with you?</label>
-                    <div class="gst-checkbox-group">
-                        <div class="gst-checkbox-item">
-                            <input type="checkbox" id="mindset" name="interests" value="mindset">
-                            <label for="mindset">Mindset & Manifestation</label>
-                        </div>
-                        <div class="gst-checkbox-item">
-                            <input type="checkbox" id="rituals" name="interests" value="rituals">
-                            <label for="rituals">Sacred Rituals</label>
-                        </div>
-                        <div class="gst-checkbox-item">
-                            <input type="checkbox" id="business" name="interests" value="business">
-                            <label for="business">Feminine Business</label>
-                        </div>
-                        <div class="gst-checkbox-item">
-                            <input type="checkbox" id="healing" name="interests" value="healing">
-                            <label for="healing">Healing & Expression</label>
-                        </div>
+            <div id="mlb2-49869911" class="ml-form-embedContainer ml-subscribe-form ml-subscribe-form-49869911">
+                <div class="row-form">
+                    <form class="ml-block-form" action="https://assets.mailerlite.com/jsonp/2865109/forms/206703435902355228/subscribe" data-code="" method="post" target="_blank">
+                    <div class="gst-form-group ml-field-group ml-field-email ml-validate-email ml-validate-required">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="fields[email]" aria-required="true" autocomplete="email">
                     </div>
+                        <div class="ml-form-recaptcha ml-validate-required" style="margin: 0 0 1.25rem;">
+                            <div class="g-recaptcha" data-sitekey="6Lf1KHQUAAAAAFNKEX1hdSWCS3mRMv4FlFaNslaD"></div>
+                        </div>
+                        <input type="hidden" name="ml-submit" value="1">
+                        <input type="hidden" name="anticsrf" value="true">
+                        <button type="submit" class="gst-btn primary" style="width: 100%;">Join the Tribe</button>
+                    </form>
                 </div>
-
-                <div class="gst-form-group">
-                    <label for="message">What's one thing you're ready to shift?</label>
-                    <textarea id="message" name="message" rows="4"></textarea>
+                <div class="row-success" style="display: none;">
+                <div class="gst-success">
+                    <h3>You're in.</h3>
+                    <p>Welcome to The Goddess Spark Tribe. Watch your inbox for news, new workbooks and special offers.</p>
                 </div>
-
-                <button type="submit" class="gst-btn" style="width: 100%;">Join the Tribe</button>
-            </form>
-
-            <div id="success-message" class="gst-success" style="display:none;">
-                <h3>You're in.</h3>
-                <p>Welcome to The Goddess Spark Tribe. Check your inbox for your welcome gift and next steps.</p>
+                </div>
             </div>
+
         </section>
 
     </main>
@@ -964,14 +931,18 @@
             });
         }
 
-        // Form submission handler
-        function handleFormSubmit(event) {
-            event.preventDefault();
-            document.getElementById('tribe-form').style.display = 'none';
-            document.getElementById('success-message').style.display = 'block';
-            document.getElementById('success-message').scrollIntoView({ behavior: 'smooth', block: 'center' });
-        }
     </script>
 
+
+    <!-- MailerLite sign-up (form 206703435902355228). Submits to Sunshine's MailerLite list. -->
+    <script src="https://www.google.com/recaptcha/api.js" async defer></script>
+    <script>
+        function ml_webform_success_49869911() {
+            var $ = ml_jQuery || jQuery;
+            $('.ml-subscribe-form-49869911 .row-success').show();
+            $('.ml-subscribe-form-49869911 .row-form').hide();
+        }
+    </script>
+    <script src="https://groot.mailerlite.com/js/w/webforms.min.js?v6332a7a4d14b62ac7a934a2e54b967a2" type="text/javascript"></script>
 </body>
 </html>

@@ -265,40 +265,32 @@
     <main class="page">
         <div class="container">
             <h1 class="page-title">Subscribe for Updates</h1>
-            <p class="page-subtitle">Choose how often you'd like to receive new posts and offerings.</p>
+            <p class="page-subtitle">Be the first to hear about new workbooks, mug launches and special offers.</p>
 
             <div class="section">
                 <div class="card">
-                    <form id="subscribeForm" class="form-grid">
-                        <div class="form-group">
-                            <label for="email" class="form-label">Email Address</label>
-                            <input type="email" id="email" name="email" class="form-input" required placeholder="your@email.com">
-                        </div>
-
-                        <div class="form-group">
-                            <label class="form-label">How often would you like to hear from us?</label>
-                            <div class="radio-group">
-                                <div class="radio-option">
-                                    <input type="radio" id="immediate" name="frequency" value="immediate" checked>
-                                    <label for="immediate">As soon as it's released</label>
-                                </div>
-                                <div class="radio-option">
-                                    <input type="radio" id="weekly" name="frequency" value="weekly">
-                                    <label for="weekly">Weekly digest</label>
-                                </div>
-                                <div class="radio-option">
-                                    <input type="radio" id="monthly" name="frequency" value="monthly">
-                                    <label for="monthly">Monthly roundup</label>
-                                </div>
+                    <div id="mlb2-49869911" class="ml-form-embedContainer ml-subscribe-form ml-subscribe-form-49869911">
+                        <div class="row-form">
+                            <form class="ml-block-form" action="https://assets.mailerlite.com/jsonp/2865109/forms/206703435902355228/subscribe" data-code="" method="post" target="_blank">
+                            <div class="form-group ml-field-group ml-field-email ml-validate-email ml-validate-required">
+                                <label for="email" class="form-label">Email Address</label>
+                                <input type="email" id="email" name="fields[email]" class="form-input" aria-required="true" placeholder="your@email.com" autocomplete="email">
                             </div>
+                                <div class="ml-form-recaptcha ml-validate-required" style="margin: 0 0 1.25rem;">
+                                    <div class="g-recaptcha" data-sitekey="6Lf1KHQUAAAAAFNKEX1hdSWCS3mRMv4FlFaNslaD"></div>
+                                </div>
+                                <input type="hidden" name="ml-submit" value="1">
+                                <input type="hidden" name="anticsrf" value="true">
+                                <button type="submit" class="btn btn-full primary">Subscribe</button>
+                            </form>
                         </div>
-
-                        <button type="submit" class="btn btn-full">Subscribe</button>
-                    </form>
-
-                    <div id="successMessage" class="success-message">
-                        <strong>Thank you! You're subscribed. 🎉</strong>
-                        <p>We'll send you updates based on your preferences.</p>
+                        <div class="row-success" style="display: none;">
+                        <div class="success-message show">
+                            <strong>Thank you! You're subscribed.</strong>
+                            <p>Watch your inbox for new workbooks, launches and special offers.</p>
+                        </div>
+                        </div>
+                    </div>
                     </div>
                 </div>
             </div>
@@ -333,25 +325,17 @@
             });
         });
 
-        // Subscribe form handling
-        document.getElementById('subscribeForm').addEventListener('submit', function(e) {
-            e.preventDefault();
-            
-            const form = this;
-            const successMessage = document.getElementById('successMessage');
-            
-            // Hide form and show success message
-            form.style.display = 'none';
-            successMessage.classList.add('show');
-            
-            // Scroll to success message
-            successMessage.scrollIntoView({ behavior: 'smooth', block: 'center' });
-            
-            // Optional: Reset form after a delay
-            setTimeout(() => {
-                form.reset();
-            }, 1000);
-        });
     </script>
+
+    <!-- MailerLite sign-up (form 206703435902355228). Submits to Sunshine's MailerLite list. -->
+    <script src="https://www.google.com/recaptcha/api.js" async defer></script>
+    <script>
+        function ml_webform_success_49869911() {
+            var $ = ml_jQuery || jQuery;
+            $('.ml-subscribe-form-49869911 .row-success').show();
+            $('.ml-subscribe-form-49869911 .row-form').hide();
+        }
+    </script>
+    <script src="https://groot.mailerlite.com/js/w/webforms.min.js?v6332a7a4d14b62ac7a934a2e54b967a2" type="text/javascript"></script>
 </body>
 </html>
