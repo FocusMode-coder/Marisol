@@ -871,7 +871,7 @@
 
         .product-card-options { display: flex; flex-direction: column; gap: .75rem; }
         .product-card-options .product-card-footer { margin: 0; }
-        .product-option-label { display: block; font-size: .7rem; letter-spacing: .12em; text-transform: uppercase; color: #a08a7c; margin-bottom: .1rem; }
+        .product-option-label { display: block; font-family: inherit; font-size: .75rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: #b8834c; margin-bottom: .15rem; }
         .product-card-footer {
             display: flex;
             align-items: center;
@@ -1048,6 +1048,25 @@
         @media (max-width: 640px) {
             .gst-courses-grid { grid-template-columns: 1fr; }
             .product-card-body { padding: 1.5rem 1.5rem 1.25rem; }
+        }
+
+        /* Product type labels: solid gold so they stand out on every photo */
+        .product-card .product-badge,
+        .product-card .product-badge.badge-digital,
+        .product-card .product-badge.badge-physical,
+        .product-card .product-badge.badge-both {
+            z-index: 2;
+            top: 0.85rem;
+            left: 0.85rem;
+            padding: 0.45rem 1rem;
+            font-size: 0.78rem;
+            font-weight: 700;
+            letter-spacing: 0.12em;
+            color: #ffffff;
+            background: linear-gradient(135deg, #c9a46a 0%, #b8834c 100%);
+            border: 1px solid rgba(255, 255, 255, 0.6);
+            box-shadow: 0 4px 12px rgba(120, 80, 30, 0.28);
+            text-shadow: 0 1px 1px rgba(80, 50, 20, 0.25);
         }
     </style>
 </head>
