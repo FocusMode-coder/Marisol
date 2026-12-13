@@ -188,6 +188,9 @@
             flex-grow: 1;
         }
 
+        .product-card-options { display: flex; flex-direction: column; gap: .75rem; }
+        .product-card-options .product-card-footer { margin: 0; }
+        .product-option-label { display: block; font-size: .7rem; letter-spacing: .12em; text-transform: uppercase; color: #a08a7c; margin-bottom: .1rem; }
         .product-card-footer {
             display: flex;
             align-items: center;
@@ -471,31 +474,43 @@
             <!-- The Goddess Spark: Book Edition -->
             <div class="product-card" data-category="physical">
                 <div class="product-card-image">
-                    <span class="product-badge badge-both">Book: Digital + Physical</span>
+                    <span class="product-badge badge-both">Digital + Physical</span>
                     <img src="/assets/images/goddess-spark-tribe-covers/SPARKIN (3D).png" alt="The Goddess Spark: Book Edition cover" loading="lazy">
                 </div>
                 <div class="product-card-body">
                     <h3 class="product-card-title">The Goddess Spark: Book Edition</h3>
                     <p class="product-card-hook">A guided journey that blends real psychology with soulful practice to help you awaken, heal, love and master the most powerful version of yourself.</p>
-                    <div class="product-card-footer">
-                        <span class="product-price">$19.99</span>
-                        <a href="#" class="product-cta primary" data-product="goddess-spark-book" data-buy-url="" onclick="buyNow(this, event)">Buy now</a>
+                    <div class="product-card-options">
+                        <div class="product-card-footer">
+                            <span class="product-price"><span class="product-option-label">Digital</span>$9.99</span>
+                            <a href="#" class="product-cta primary" data-product="goddess-spark-book-digital" data-buy-url="" onclick="buyNow(this, event)">Buy digital</a>
+                        </div>
+                        <div class="product-card-footer">
+                            <span class="product-price"><span class="product-option-label">Physical copy</span>$14.99</span>
+                            <a href="#" class="product-cta primary" data-product="goddess-spark-book-print" data-buy-url="" onclick="buyNow(this, event)">Buy print</a>
+                        </div>
                     </div>
                 </div>
             </div>
 
             <!-- Goddess Spark Planner &amp; Journal -->
-            <div class="product-card" data-category="digital">
+            <div class="product-card" data-category="physical">
                 <div class="product-card-image">
-                    <span class="product-badge badge-digital">Digital Planner</span>
+                    <span class="product-badge badge-both">Digital + Physical</span>
                     <img src="/assets/images/products/planner-3d: fisico:digital. 14.99.png" alt="Goddess Spark Planner &amp; Journal cover" loading="lazy" style="object-position: center bottom;">
                 </div>
                 <div class="product-card-body">
                     <h3 class="product-card-title">Goddess Spark Planner &amp; Journal</h3>
                     <p class="product-card-hook">Your ritual companion for intentional living. Goals, manifestation, daily planning, wellness check ins, journaling and challenges.</p>
-                    <div class="product-card-footer">
-                        <span class="product-price">$14.99</span>
-                        <a href="#" class="product-cta primary" data-product="planner-journal" data-buy-url="" onclick="buyNow(this, event)">Buy now</a>
+                    <div class="product-card-options">
+                        <div class="product-card-footer">
+                            <span class="product-price"><span class="product-option-label">Digital</span>$9.99</span>
+                            <a href="#" class="product-cta primary" data-product="planner-journal-digital" data-buy-url="" onclick="buyNow(this, event)">Buy digital</a>
+                        </div>
+                        <div class="product-card-footer">
+                            <span class="product-price"><span class="product-option-label">Physical copy</span>$14.99</span>
+                            <a href="#" class="product-cta primary" data-product="planner-journal-print" data-buy-url="" onclick="buyNow(this, event)">Buy print</a>
+                        </div>
                     </div>
                 </div>
             </div>
