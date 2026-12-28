@@ -385,6 +385,7 @@
         .aff-social-links { display: flex; justify-content: center; flex-wrap: wrap; gap: .9rem; }
         .aff-social-btn { display: inline-block; padding: .85rem 1.8rem; border-radius: 999px; background: #2a1a14; color: #fff; text-decoration: none; font-size: .9rem; letter-spacing: .06em; transition: background .25s; }
         .aff-social-btn:hover { background: #d4a574; color: #2a1a14; }
+        .aff-store-tag { background: #2a1a14; color: #fff; letter-spacing: .12em; }
     </style>
 </head>
 <body class="page page-shop">
@@ -473,7 +474,8 @@
 ];
 
         const PRODUCTS = [
-            // { category: "workspace", name: "Product name", note: "Why I love it", image: "/assets/images/affiliate/product.jpg", link: "https://your-affiliate-link", price: "$29" },
+            // store: where it is sold, e.g. "Amazon", "Sephora", "TikTok Shop" (shows as a tag on the card)
+            // { store: "Amazon", category: "workspace", name: "Product name", note: "Why I love it", image: "/assets/images/affiliate/product.jpg", link: "https://your-affiliate-link", price: "$29" },
         ];
 
         (function render() {
@@ -489,7 +491,7 @@
                 return '<section class="aff-category"><h2 class="aff-category-title">' + cat.title + '</h2>' +
                     '<p class="aff-category-sub">' + cat.sub + '</p><div class="products-grid">' +
                     items.map(p => '<div class="product-card">' +
-                        '<div class="product-card-image">' + (p.image ? '<img src="' + esc(p.image) + '" alt="' + esc(p.name) + '" loading="lazy">' : '') + '</div>' +
+                        '<div class="product-card-image">' + (p.store ? '<span class="product-badge aff-store-tag">' + esc(p.store) + '</span>' : '') + (p.image ? '<img src="' + esc(p.image) + '" alt="' + esc(p.name) + '" loading="lazy">' : '') + '</div>' +
                         '<div class="product-card-body"><h3 class="product-card-title">' + esc(p.name) + '</h3>' +
                         '<p class="product-card-hook">' + esc(p.note) + '</p>' +
                         '<div class="product-card-footer"><span class="product-price">' + esc(p.price || '') + '</span>' +
