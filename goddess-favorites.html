@@ -386,6 +386,7 @@
         .aff-social-btn { display: inline-block; padding: .85rem 1.8rem; border-radius: 999px; background: #2a1a14; color: #fff; text-decoration: none; font-size: .9rem; letter-spacing: .06em; transition: background .25s; }
         .aff-social-btn:hover { background: #d4a574; color: #2a1a14; }
         .aff-store-tag { background: #2a1a14; color: #fff; letter-spacing: .12em; }
+        .aff-category .product-card-image { background: #fff; }
     </style>
 </head>
 <body class="page page-shop">
@@ -452,14 +453,24 @@
            ========================================================= */
         const CATEGORIES = [
     {
-        "id": "selfcare",
-        "title": "Self-Care &amp; Wellness",
-        "sub": "Rituals and products that nurture mind, body, and spirit."
-    },
-    {
         "id": "beauty",
         "title": "Beauty &amp; Skincare",
         "sub": "The glow-getters I keep coming back to."
+    },
+    {
+        "id": "hair-nails",
+        "title": "Hair &amp; Nails",
+        "sub": "Smooth, shiny hair and salon-worthy nails at home."
+    },
+    {
+        "id": "health",
+        "title": "Health &amp; Wellness",
+        "sub": "Everyday essentials for rest, nourishment, and a healthy routine."
+    },
+    {
+        "id": "selfcare",
+        "title": "Self-Care &amp; Relaxation",
+        "sub": "Rituals and products that nurture mind, body, and spirit."
     },
     {
         "id": "spiritual",
@@ -474,8 +485,27 @@
 ];
 
         const PRODUCTS = [
-            // store: where it is sold, e.g. "Amazon", "Sephora", "TikTok Shop" (shows as a tag on the card)
-            // { store: "Amazon", category: "selfcare", name: "Product name", note: "Why I love it", image: "/assets/images/affiliate/product.jpg", link: "https://your-affiliate-link", price: "$29" },
+            // TODO: replace each link with your Amazon Associates link (SiteStripe) once approved.
+            {"store": "Amazon", "category": "beauty", "name": "Estée Lauder Advanced Night Repair Serum", "note": "Anti-aging, hydrating night serum with hyaluronic acid and peptides.", "image": "/assets/images/affiliate/estee-lauder-night-repair.jpg", "link": "https://www.amazon.com/s?k=Estee+Lauder+Advanced+Night+Repair+Synchronized+Multi-Recovery+Complex+serum"},
+            {"store": "Amazon", "category": "beauty", "name": "MISSHA Time Revolution Night Repair Serum", "note": "K-beauty ampoule that helps a tired complexion look smoother by morning.", "image": "/assets/images/affiliate/missha-night-repair.jpg", "link": "https://www.amazon.com/s?k=MISSHA+Time+Revolution+Night+Repair+Ampoule+5X"},
+            {"store": "Amazon", "category": "beauty", "name": "Maskiss 24K Gold Under Eye Patches", "note": "Collagen eye masks for puffy eyes and dark circles, 50 pairs.", "image": "/assets/images/affiliate/maskiss-24k-gold-eye-patches.jpg", "link": "https://www.amazon.com/s?k=Maskiss+24k+Gold+Under+Eye+Patches+50+pairs"},
+            {"store": "Amazon", "category": "beauty", "name": "Rael Collagen Facial Sheet Masks", "note": "Hydrating, soothing K-beauty sheet masks for all skin types.", "image": "/assets/images/affiliate/rael-collagen-masks.jpg", "link": "https://www.amazon.com/s?k=Rael+Collagen+Facial+Sheet+Masks"},
+            {"store": "Amazon", "category": "beauty", "name": "Cetaphil Daily Facial Cleanser", "note": "Gentle, fragrance-free cleanser for normal to oily skin.", "image": "/assets/images/affiliate/cetaphil-daily-cleanser.jpg", "link": "https://www.amazon.com/s?k=Cetaphil+Daily+Facial+Cleanser+Oily+Combination+16oz"},
+            {"store": "Amazon", "category": "beauty", "name": "L'Oréal HydraFresh Toner (2 Pack)", "note": "Alcohol-free toner with Pro-Vitamin B5 for smoother, brighter skin.", "image": "/assets/images/affiliate/loreal-hydrafresh-toner.jpg", "link": "https://www.amazon.com/s?k=L%27Oreal+Paris+HydraFresh+Toner+2+count"},
+            {"store": "Amazon", "category": "beauty", "name": "Anessa Perfect UV Sunscreen Gel SPF 50+", "note": "Lightweight skincare gel sunscreen for everyday protection.", "image": "/assets/images/affiliate/anessa-sunscreen-gel.jpg", "link": "https://www.amazon.com/s?k=Anessa+Perfect+UV+Sunscreen+Skincare+Gel"},
+            {"store": "Amazon", "category": "beauty", "name": "Kitsch Dermaplane Razors (12 Pack)", "note": "Facial razors for smoother skin and brow shaping.", "image": "/assets/images/affiliate/kitsch-dermaplaner.jpg", "link": "https://www.amazon.com/s?k=Kitsch+Dermaplane+Razor+Blush+12+pcs"},
+            {"store": "Amazon", "category": "hair-nails", "name": "COLOR WOW Extra Strength Dream Coat", "note": "Anti-humidity, anti-frizz spray for glassy-smooth hair.", "image": "/assets/images/affiliate/color-wow-dream-coat.jpg", "link": "https://www.amazon.com/s?k=COLOR+WOW+Extra+Strength+Dream+Coat"},
+            {"store": "Amazon", "category": "hair-nails", "name": "L'Oréal Elvive Extraordinary Oil", "note": "Multi-use hair oil and heat protectant for dry, frizzy hair.", "image": "/assets/images/affiliate/loreal-elvive-oil.jpg", "link": "https://www.amazon.com/s?k=L%27Oreal+Paris+Elvive+Extraordinary+Oil+3.4+oz"},
+            {"store": "Amazon", "category": "hair-nails", "name": "BTArtbox Gel Glue & Tip Primer Set", "note": "Long-lasting gel glue for at-home press-on nails.", "image": "/assets/images/affiliate/btartbox-gel-glue-set.jpg", "link": "https://www.amazon.com/s?k=BTArtbox+Gel+Glue+Set+Gel+Nail+Glue+Tip+Primer"},
+            {"store": "Amazon", "category": "hair-nails", "name": "UPF50+ UV Protection Gloves", "note": "Fingerless gloves that protect your hands during gel manicures.", "image": "/assets/images/affiliate/uv-protection-gloves.jpg", "link": "https://www.amazon.com/s?k=MelodySusie+UPF50%2B+Fingerless+UV+Protection+Gloves"},
+            {"store": "Amazon", "category": "health", "name": "Natrol Ultra Sleep 3-in-1", "note": "Melatonin, GABA and botanicals to help you wake up rested.", "image": "/assets/images/affiliate/natrol-ultra-sleep.jpg", "link": "https://www.amazon.com/s?k=Natrol+Ultra+Sleep+3-in-1+Melatonin+GABA"},
+            {"store": "Amazon", "category": "health", "name": "Yogi Honey Lavender Stress Relief Tea (6 Pack)", "note": "Organic, caffeine-free herbal tea for a calming moment.", "image": "/assets/images/affiliate/yogi-stress-relief-tea.jpg", "link": "https://www.amazon.com/s?k=Yogi+Honey+Lavender+Stress+Relief+Tea+6+pack"},
+            {"store": "Amazon", "category": "health", "name": "ALOHA Organic Protein Bars (12 Pack)", "note": "Plant-based chocolate chip cookie dough bars, 14g protein.", "image": "/assets/images/affiliate/aloha-protein-bars.jpg", "link": "https://www.amazon.com/s?k=ALOHA+Organic+Protein+Bars+Chocolate+Chip+Cookie+Dough+12+pack"},
+            {"store": "Amazon", "category": "health", "name": "Crest 3D Whitestrips Professional Effects", "note": "Enamel-safe teeth whitening kit, 22 treatments.", "image": "/assets/images/affiliate/crest-3d-whitestrips.jpg", "link": "https://www.amazon.com/s?k=Crest+3D+Whitestrips+Professional+Effects+44+strips"},
+            {"store": "Amazon", "category": "health", "name": "GuruNanda Tongue Scrapers (2 Pack)", "note": "Stainless steel tongue scrapers with a travel case.", "image": "/assets/images/affiliate/gurunanda-tongue-scraper.jpg", "link": "https://www.amazon.com/s?k=GuruNanda+Tongue+Scraper+2+pack+stainless+steel"},
+            {"store": "Amazon", "category": "selfcare", "name": "Dr Teal's Soothe & Sleep Foaming Bath", "note": "Epsom salt and lavender bubble bath, family size.", "image": "/assets/images/affiliate/dr-teals-foaming-bath.jpg", "link": "https://www.amazon.com/s?k=Dr+Teal%27s+Foaming+Bath+Soothe+Sleep+Lavender+62.5+oz"},
+            {"store": "Amazon", "category": "selfcare", "name": "Maple Holistics Aromatherapy Massage Oil", "note": "Relaxing lavender massage oil with jojoba and sweet almond.", "image": "/assets/images/affiliate/maple-holistics-massage-oil.jpg", "link": "https://www.amazon.com/s?k=Maple+Holistics+Sensual+Massage+Oil+Lavender"},
+            {"store": "Amazon", "category": "selfcare", "name": "Dried Orange Slices", "note": "For simmer pots, cocktails, garlands, and cozy decor.", "image": "/assets/images/affiliate/dried-orange-slices.jpg", "link": "https://www.amazon.com/s?k=Aotrytion+Dried+Orange+Slices"}
         ];
 
         (function render() {
