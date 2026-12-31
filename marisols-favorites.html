@@ -1570,7 +1570,7 @@
                     return '<section class="aff-category"><h3 class="aff-category-title">' + cat.title + '</h3>' +
                         '<p class="aff-category-sub">' + cat.sub + '</p><div class="products-grid">' + items.map(card).join('') + '</div></section>';
                 }).join('');
-                return '<section class="fav-section" id="' + sec.id + '"><div class="fav-section-head"><span class="fav-section-icon">' + sec.icon + '</span>' +
+                return '<section class="fav-section" id="' + sec.id + '"><div class="fav-section-head">' + (sec.icon ? '<span class="fav-section-icon">' + sec.icon + '</span>' : '') +
                     '<h2>' + sec.title + '</h2><p>' + sec.intro + '</p></div>' +
                     (cats || '<div class="aff-empty"><h3>Coming soon &#10024;</h3><p>I&#8217;m curating my favorite finds for you. Check back soon!</p></div>') + '</section>';
             }).join('');
