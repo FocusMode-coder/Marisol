@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /keep-alive.html
+Allow: /
+
+Sitemap: https://marisol-fa8l.onrender.com/sitemap.xml

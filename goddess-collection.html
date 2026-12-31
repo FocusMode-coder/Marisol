@@ -3,7 +3,21 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>The Goddess Collection Marisol</title>
+    <title>The Goddess Collection | Marisol</title>
+    <meta name="description" content="The Goddess Collection: custom, ethereal gowns and dresses designed by Marisol. Inquire about your own one-of-a-kind piece.">
+    <link rel="canonical" href="https://marisol-fa8l.onrender.com/goddess-collection.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Marisol">
+    <meta property="og:title" content="The Goddess Collection | Marisol">
+    <meta property="og:description" content="The Goddess Collection: custom, ethereal gowns and dresses designed by Marisol. Inquire about your own one-of-a-kind piece.">
+    <meta property="og:url" content="https://marisol-fa8l.onrender.com/goddess-collection.html">
+    <meta property="og:image" content="https://marisol-fa8l.onrender.com/assets/images/social-share.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/logo/favicon-32.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="/assets/logo/favicon-192.png">
+    <link rel="apple-touch-icon" href="/assets/logo/apple-touch-icon.png">
     <link rel="stylesheet" href="/styles.css">
     <link rel="stylesheet" href="/assets/styles/site.css">
     <link rel="stylesheet" href="/assets/styles/goddess-collection.css">
@@ -118,9 +132,9 @@
                 <textarea id="inquiryDetails" name="inquiryDetails" class="form-input form-textarea" rows="6" required placeholder="Describe the occasion, your style preferences, timeline..."></textarea>
             </div>
             <div class="form-group">
-                <label for="fileUpload" class="form-label">Attach Inspiration Images</label>
-                <input type="file" id="fileUpload" name="fileUpload" class="form-input form-file" multiple>
-                <span class="form-help">Optional attach any reference images</span>
+                <label for="fileUpload" class="form-label">Inspiration Links</label>
+                <input type="text" id="fileUpload" name="links" class="form-input" placeholder="Pinterest, Instagram or Google Drive links">
+                <span class="form-help">Optional: share links to any reference images</span>
             </div>
             <button type="submit" class="form-submit-btn">Submit Inquiry</button>
         </form>
@@ -141,6 +155,7 @@
                 <a href="/contact.html" class="footer-link">Contact</a>
                 <a href="/about.html" class="footer-link">About</a>
                 <a href="/blogs.html" class="footer-link">Blogs</a>
+                <a href="/privacy-policy.html" class="footer-link">Privacy Policy</a>
             </nav>
             <p class="footer-copyright">© Marisol All rights reserved.</p>
         </div>
@@ -189,11 +204,15 @@
 
         document.getElementById('goddessForm').addEventListener('submit', function(e) {
             e.preventDefault();
-            this.style.display = 'none';
-            const s = document.getElementById('goddessSuccess');
-            s.style.display = 'block';
-            s.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            const form = this;
+            sendForm(form, 'New Goddess Collection inquiry', function () {
+                form.style.display = 'none';
+                const s = document.getElementById('goddessSuccess');
+                s.style.display = 'block';
+                s.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            });
         });
     </script>
+    <script src="/assets/js/send-form.js"></script>
 </body>
 </html>
