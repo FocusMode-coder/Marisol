@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Refund Policy | Marisol</title>
+    <meta name="description" content="How refunds work for digital products, printed books and services from Marisol.">
+    <link rel="canonical" href="https://marisolbusiness.com/refund-policy.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Marisol">
+    <meta property="og:title" content="Refund Policy | Marisol">
+    <meta property="og:description" content="How refunds work for digital products, printed books and services from Marisol.">
+    <meta property="og:url" content="https://marisolbusiness.com/refund-policy.html">
+    <meta property="og:image" content="https://marisolbusiness.com/assets/images/social-share.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/logo/favicon-32.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="/assets/logo/favicon-192.png">
+    <link rel="apple-touch-icon" href="/assets/logo/apple-touch-icon.png">
+    <link rel="stylesheet" href="/styles.css">
+    <link rel="stylesheet" href="/assets/styles/site.css">
+    <link rel="stylesheet" href="/assets/styles/about.css">
+    <style>
+        .policy { max-width: 760px; margin: 0 auto; padding: 9rem 1.5rem 5rem; color: #4a3a32; line-height: 1.8; }
+        .policy h1 { font-family: Georgia, 'Times New Roman', serif; font-weight: 400; font-size: clamp(2.2rem, 5vw, 3rem); color: #2a1a14; margin-bottom: .5rem; }
+        .policy .updated { color: #9a8478; margin-bottom: 2.5rem; font-size: .95rem; }
+        .policy h2 { font-family: Georgia, 'Times New Roman', serif; font-weight: 400; font-size: 1.45rem; color: #2a1a14; margin: 2.25rem 0 .6rem; }
+        .policy p, .policy li { font-size: 1.02rem; }
+        .policy ul { padding-left: 1.25rem; margin: .5rem 0 1rem; }
+        .policy a { color: #b8865a; }
+    </style>
+</head>
+<body class="page page-privacy">
+    <nav class="marisol-navbar">
+        <div class="nav-container">
+            <ul class="nav-menu">
+                <li><a href="/index.html" class="nav-link">Home</a></li>
+                <li><a href="/products.html" class="nav-link">Shop</a></li>
+                <li><a href="/apparel-consulting.html" class="nav-link">Business Services</a></li>
+                <li><a href="/contact.html" class="nav-link">Contact</a></li>
+                <li><a href="/about.html" class="nav-link">About</a></li>
+                <li><a href="/blogs.html" class="nav-link">Blogs</a></li>
+                <li><a href="/marisols-favorites.html" class="nav-link">Marisol&#8217;s Favorites</a></li>
+            </ul>
+            <button class="hamburger" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <main class="policy">
+        <h1>Refund Policy</h1>
+        <p class="updated">Last updated: December 30, 2026</p>
+
+        <h2>Digital products</h2>
+        <p>Workbooks, planners, courses and guides are delivered as downloads right after purchase, so sales are final and I don&#8217;t offer refunds for a change of mind.</p>
+        <h2>When I will make it right</h2>
+        <p>Contact me within 14 days of your purchase and I will fix the problem or refund you if:</p>
+        <ul>
+            <li>the file is damaged, won&#8217;t open, or never arrived</li>
+            <li>you were charged twice for the same product</li>
+            <li>the product is significantly different from its description</li>
+        </ul>
+        <h2>How to ask</h2>
+        <p>Send a message through the <a href="/contact.html">contact page</a> with your name, the email you used at checkout, the product name and what went wrong. Approved refunds go back to your original payment method. Your bank decides how long the money takes to appear.</p>
+        <h2>Books and planners bought on Amazon</h2>
+        <p>Printed copies bought on Amazon are covered by Amazon&#8217;s return policy. Please request those returns through your Amazon account.</p>
+        <h2>Soul Shine Collections</h2>
+        <p>Orders from soulshinecollections.com follow the return policy on that store.</p>
+        <h2>Products I recommend</h2>
+        <p>Items on Marisol&#8217;s Favorites are sold by other retailers. Returns are handled by the store you bought from.</p>
+        <h2>Coaching, consulting and custom gowns</h2>
+        <p>Payment, cancellation and refund terms for these services are agreed in writing before work begins.</p>
+        <h2>Your legal rights</h2>
+        <p>Nothing in this policy limits any refund or consumer rights you have under the law where you live.</p>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-container">
+            <nav class="footer-nav">
+                <a href="/index.html" class="footer-link">Home</a>
+                <a href="/contact.html" class="footer-link">Contact</a>
+                <a href="/about.html" class="footer-link">About</a>
+                <a href="/blogs.html" class="footer-link">Blogs</a>
+                <a href="/privacy-policy.html" class="footer-link">Privacy Policy</a>
+                <a href="/refund-policy.html" class="footer-link">Refund Policy</a>
+                <a href="/terms.html" class="footer-link">Terms</a>
+            </nav>
+            <p class="footer-copyright">© Marisol All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        const hamburger = document.querySelector('.hamburger');
+        const navMenu = document.querySelector('.nav-menu');
+        
+        hamburger.addEventListener('click', () => {
+            hamburger.classList.toggle('active');
+            navMenu.classList.toggle('active');
+        });
+        
+        document.querySelectorAll('.nav-link').forEach(link => {
+            link.addEventListener('click', () => {
+                hamburger.classList.remove('active');
+                navMenu.classList.remove('active');
+            });
+        });
+    </script>
+</body>
+</html>
