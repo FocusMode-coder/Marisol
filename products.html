@@ -653,7 +653,7 @@
                     <p class="product-card-hook">A new chapter is unfolding. Stay focused on what you want to create.</p>
                     <div class="product-card-footer">
                         <span class="product-price">$9.70</span>
-                        <a href="#" class="product-cta primary" data-product="mug-111-new-beginnings" data-buy-url="" onclick="buyNow(this, event)">Notify me</a>
+                        <a href="/mug-waitlist.html" class="product-cta primary" data-product="mug-111-new-beginnings" data-buy-url="" onclick="buyNow(this, event)">Notify me</a>
                     </div>
                 </div>
             </div>
@@ -669,7 +669,7 @@
                     <p class="product-card-hook">Have faith. Everything is unfolding in perfect divine timing.</p>
                     <div class="product-card-footer">
                         <span class="product-price">$9.70</span>
-                        <a href="#" class="product-cta primary" data-product="mug-222-harmony" data-buy-url="" onclick="buyNow(this, event)">Notify me</a>
+                        <a href="/mug-waitlist.html" class="product-cta primary" data-product="mug-222-harmony" data-buy-url="" onclick="buyNow(this, event)">Notify me</a>
                     </div>
                 </div>
             </div>
@@ -685,7 +685,7 @@
                     <p class="product-card-hook">A divine sign of growth. Share your gifts and step boldly into your purpose.</p>
                     <div class="product-card-footer">
                         <span class="product-price">$9.70</span>
-                        <a href="#" class="product-cta primary" data-product="mug-333-creativity-expansion" data-buy-url="" onclick="buyNow(this, event)">Notify me</a>
+                        <a href="/mug-waitlist.html" class="product-cta primary" data-product="mug-333-creativity-expansion" data-buy-url="" onclick="buyNow(this, event)">Notify me</a>
                     </div>
                 </div>
             </div>
@@ -701,7 +701,7 @@
                     <p class="product-card-hook">I am divinely protected, guided and supported by the universe.</p>
                     <div class="product-card-footer">
                         <span class="product-price">$9.70</span>
-                        <a href="#" class="product-cta primary" data-product="mug-444-protection" data-buy-url="" onclick="buyNow(this, event)">Notify me</a>
+                        <a href="/mug-waitlist.html" class="product-cta primary" data-product="mug-444-protection" data-buy-url="" onclick="buyNow(this, event)">Notify me</a>
                     </div>
                 </div>
             </div>
@@ -717,7 +717,7 @@
                     <p class="product-card-hook">Let go of what no longer serves you and step into a higher version of yourself.</p>
                     <div class="product-card-footer">
                         <span class="product-price">$9.70</span>
-                        <a href="#" class="product-cta primary" data-product="mug-555-transformation" data-buy-url="" onclick="buyNow(this, event)">Notify me</a>
+                        <a href="/mug-waitlist.html" class="product-cta primary" data-product="mug-555-transformation" data-buy-url="" onclick="buyNow(this, event)">Notify me</a>
                     </div>
                 </div>
             </div>
@@ -733,7 +733,7 @@
                     <p class="product-card-hook">A gentle reminder to restore balance and nurture yourself.</p>
                     <div class="product-card-footer">
                         <span class="product-price">$9.70</span>
-                        <a href="#" class="product-cta primary" data-product="mug-666-realignment" data-buy-url="" onclick="buyNow(this, event)">Notify me</a>
+                        <a href="/mug-waitlist.html" class="product-cta primary" data-product="mug-666-realignment" data-buy-url="" onclick="buyNow(this, event)">Notify me</a>
                     </div>
                 </div>
             </div>
@@ -749,7 +749,7 @@
                     <p class="product-card-hook">You are on the right path. Divine guidance is all around you.</p>
                     <div class="product-card-footer">
                         <span class="product-price">$9.70</span>
-                        <a href="#" class="product-cta primary" data-product="mug-777-spiritual-awakening" data-buy-url="" onclick="buyNow(this, event)">Notify me</a>
+                        <a href="/mug-waitlist.html" class="product-cta primary" data-product="mug-777-spiritual-awakening" data-buy-url="" onclick="buyNow(this, event)">Notify me</a>
                     </div>
                 </div>
             </div>
@@ -765,7 +765,7 @@
                     <p class="product-card-hook">I am a magnet for abundance, wealth, opportunity and divine flow.</p>
                     <div class="product-card-footer">
                         <span class="product-price">$9.70</span>
-                        <a href="#" class="product-cta primary" data-product="mug-888-abundance" data-buy-url="" onclick="buyNow(this, event)">Notify me</a>
+                        <a href="/mug-waitlist.html" class="product-cta primary" data-product="mug-888-abundance" data-buy-url="" onclick="buyNow(this, event)">Notify me</a>
                     </div>
                 </div>
             </div>
@@ -781,7 +781,7 @@
                     <p class="product-card-hook">A powerful cycle is ending to make space for a beautiful new beginning.</p>
                     <div class="product-card-footer">
                         <span class="product-price">$9.70</span>
-                        <a href="#" class="product-cta primary" data-product="mug-999-rebirth" data-buy-url="" onclick="buyNow(this, event)">Notify me</a>
+                        <a href="/mug-waitlist.html" class="product-cta primary" data-product="mug-999-rebirth" data-buy-url="" onclick="buyNow(this, event)">Notify me</a>
                     </div>
                 </div>
             </div>
@@ -839,6 +839,8 @@
             var url = el.getAttribute('data-buy-url');
             if (url && url.indexOf('https://') === 0) {
                 window.location.href = url;
+            } else if ((el.getAttribute('data-product') || '').indexOf('mug-') === 0) {
+                window.location.href = '/mug-waitlist.html';
             } else {
                 openModal();
             }
