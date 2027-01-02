@@ -2218,3 +2218,22 @@ body {
     letter-spacing: 0.08em;
     font-weight: 500;
 }
+
+/* Homepage: what you can expect + invitation to review */
+.promise-section { background: #fdf8f3; padding: 4.5rem 1.5rem; }
+.promise-header { max-width: 640px; margin: 0 auto 2.5rem; text-align: center; }
+.promise-eyebrow { color: #a8703f; font-size: 0.75rem; letter-spacing: 0.2em; text-transform: uppercase; margin-bottom: 0.75rem; }
+.promise-header h2 { font-size: clamp(1.6rem, 3vw, 2.1rem); font-weight: 400; color: #1a1a1a; margin-bottom: 1rem; }
+.promise-header p:last-child { color: #5a5a5a; line-height: 1.7; }
+.promise-grid { max-width: 1080px; margin: 0 auto; display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; }
+.promise-card { background: #fff; border: 1px solid #f0e4d8; border-radius: 16px; padding: 1.75rem; display: flex; flex-direction: column; }
+.promise-card h3 { font-size: 1.15rem; font-weight: 400; color: #1a1a1a; margin-bottom: 0.75rem; }
+.promise-card p { color: #5a5a5a; font-size: 0.95rem; line-height: 1.7; margin-bottom: 1.25rem; }
+.promise-card a { color: #a8703f; font-size: 0.9rem; text-decoration: none; margin-top: auto; }
+.promise-card a:hover { text-decoration: underline; }
+.promise-card--invite { background: #2a1a14; border-color: #2a1a14; }
+.promise-card--invite h3 { color: #fff; }
+.promise-card--invite p { color: #e6d9cf; }
+.promise-card--invite a { color: #e2b98a; }
+@media (max-width: 900px) { .promise-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 600px) { .promise-grid { grid-template-columns: 1fr; } }
