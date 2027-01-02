@@ -409,6 +409,20 @@
         .fav-section-head h2 { font-family: Georgia, 'Times New Roman', serif; font-weight: 400; font-size: clamp(2rem, 4.5vw, 2.8rem); color: #2a1a14; margin-bottom: .75rem; letter-spacing: -.01em; }
         .fav-section-head p { color: #7a6a62; line-height: 1.7; font-size: 1.02rem; }
         .fav-section .aff-category-title { font-size: clamp(1.3rem, 2.6vw, 1.6rem); }
+        /* Compact product cards */
+        .aff-category .products-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 1rem; }
+        .aff-category .product-card { border-radius: 14px; }
+        .aff-category .product-card-image { padding: .75rem; }
+        .aff-category .product-badge { top: .5rem; left: .5rem; padding: .2rem .55rem; font-size: .56rem; z-index: 1; }
+        .aff-category .product-card-body { padding: .8rem .8rem .9rem; }
+        .aff-category .product-card-title { font-size: .92rem; margin-bottom: .35rem; }
+        .aff-category .aff-card-note { font-size: .62rem; letter-spacing: .08em; }
+        .aff-category .product-card-hook { font-size: .78rem; line-height: 1.5; margin-bottom: .75rem; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; flex-grow: 0; }
+        .aff-category .product-card-footer { margin-top: auto; justify-content: center; }
+        .aff-category .product-cta { padding: .45rem .8rem; font-size: .72rem; white-space: normal; text-align: center; }
+        .aff-category .product-card-footer > :empty { display: none; }
+        @media (max-width: 1024px) { .aff-category .products-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+        @media (max-width: 640px) { .aff-category .products-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .75rem; } }
     </style>
     <script src="/assets/js/analytics.js" defer></script>
 </head>
